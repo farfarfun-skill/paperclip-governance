@@ -33,7 +33,7 @@
 ### 范围外
 
 - 通用项目生命周期治理（见 `farfarfun-skill/project-manager` 仓库）。
-- 服务发布、Bash 生命周期脚本、多仓库子模块编排规范（见 `farfarfun-skill/service-governance` 仓库）。
+- 服务发布、Bash 生命周期脚本、多仓库子模块编排规范（见 `farfarfun-skill/engineering` 仓库）。
 - 代替产品、技术、测试或发布负责人作最终业务决策。
 
 ## 重要约定
